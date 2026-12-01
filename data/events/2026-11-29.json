@@ -1,12 +1,19 @@
 {
     "date": "2026-11-29",
-    "updated_at": "2026-11-30T06:57:44",
+    "updated_at": "2026-12-01T01:24:24",
     "events": [
         {
             "id": "hc-kometa-brno-rytiri-kladno-15",
             "title": "HC Kometa Brno - Rytíři Kladno - Winning Group Arena",
             "time": "18:00",
             "url": "https://www.winninggrouparena.cz/event/hc-kometa-brno-rytiri-kladno-15/",
+            "status": "active"
+        },
+        {
+            "id": "kometa-2026-11-29-rytiri-kladno",
+            "title": "HC Kometa Brno - Rytíři Kladno",
+            "time": "19:00",
+            "url": "https://www.hc-kometa.cz/zapas.asp?id=Kometa-tesne-padla-s-Kladnem-rozhodla-treti-tretina-10205",
             "status": "active"
         }
     ]
