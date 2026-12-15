@@ -1,11 +1,11 @@
 {
     "date": "2027-03-05",
-    "updated_at": "2026-12-14T07:28:00",
+    "updated_at": "2026-12-15T09:43:11",
     "events": [
         {
             "id": "kometa-2027-03-05-hc-vitkovice-ridera",
             "title": "HC Kometa Brno - HC VÍTKOVICE RIDERA",
-            "time": "19:00",
+            "time": "17:30",
             "url": "https://www.hc-kometa.cz/zapasy.asp",
             "status": "active"
         }
