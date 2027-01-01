@@ -1,12 +1,19 @@
 {
     "date": "2026-12-28",
-    "updated_at": "2026-12-31T23:16:10",
+    "updated_at": "2027-01-01T05:52:27",
     "events": [
         {
             "id": "hc-kometa-brno-hc-dynamo-pardubice-24",
             "title": "HC Kometa Brno - HC Dynamo Pardubice - Winning Group Arena",
             "time": "18:00",
             "url": "https://www.winninggrouparena.cz/event/hc-kometa-brno-hc-dynamo-pardubice-24/",
+            "status": "active"
+        },
+        {
+            "id": "kometa-2026-12-28-hc-dynamo-pardubice",
+            "title": "HC Kometa Brno - HC Dynamo Pardubice",
+            "time": "19:00",
+            "url": "https://www.hc-kometa.cz/zapas.asp?id=Kometa-nasazela-Pardubicim-pet-golu-a-bere-vitezstvi-10212",
             "status": "active"
         }
     ]
